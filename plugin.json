@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pm-wingman",
+  "displayName": "Product Wingman",
+  "version": "1.0.0",
+  "description": "The same board every time you decide what to build first, who owns what or what customers need. Seventeen product frameworks, such as RICE and RACI.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "One engineer next quarter, three requests: bulk export, single sign-on, a mobile app. What comes first?",
+    "Map the jobs our customers hire our product for.",
+    "Build a KPI tree for our activation goal."
+  ],
+  "author": {
+    "name": "Response Shift",
+    "url": "https://responseshift.com"
+  },
+  "homepage": "https://product.responseshift.com/plugin",
+  "repository": "https://github.com/RSDev1-1/product-wingman-antigravity",
+  "license": "Proprietary",
+  "keywords": [
+    "product-management",
+    "frameworks",
+    "prioritization",
+    "roadmap"
+  ]
+}
