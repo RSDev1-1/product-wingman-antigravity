@@ -38,6 +38,14 @@ A RACI board opens with the four teams. It shows when nobody is accountable.
 A Jobs To Be Done board opens with what you know. What your agent added stays marked
 until you confirm it.
 
+**Ask a short question, no board needed.** Ask:
+
+> Many people try our app once and never come back. Should we send them more emails?
+
+Your agent answers in text from short notes on twelve product subjects that come with
+the plugin: why people try it and do not return, two ways to go and the
+sign that would tip it. The choice stays yours.
+
 ## Set it up once
 
 Add the plugin, open it under **Plugins**, **Installed**, and sign in once with a Response
@@ -80,9 +88,13 @@ If you choose it when you connect, Product Wingman also keeps:
   stakeholders think, as short notes. Your agent looks them up at the start of product
   work and saves what you tell it.
 
-Keeping work is off for each app until you allow it. Your agent says where each note
-went, and you can undo it. You see, export and delete everything on your own pages, and
-it stays until you delete it.
+Keeping work is off for each app until you say yes. Until then your agent may show you a
+card with that question, once in a chat, when you mention something worth keeping;
+“Don't ask again” on it ends that. The card holds nothing from your chat, and your agent
+sends none of your decisions or notes to be kept before you say yes. Then they go to
+your Response Shift account. Your agent says where each note went, and you can undo it.
+You see, export and delete everything on your own pages, and it stays until you delete
+it.
 
 Where the AI tidy-up is on for your account, it is also done by an AI model run
 by Anthropic. It reads notes in Second brain and answers only whether one note already

@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "pm-wingman",
   "displayName": "Product Wingman",
-  "version": "1.0.0",
-  "description": "The same board every time you decide what to build first, who owns what or what customers need. Seventeen product frameworks, such as RICE and RACI.",
+  "version": "1.0.1",
+  "description": "The same board every time you decide what to build first, and short questions answered with causes and two ways to go. Seventeen product frameworks.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "One engineer next quarter, three requests: bulk export, single sign-on, a mobile app. What comes first?",
